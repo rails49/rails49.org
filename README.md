@@ -1,5 +1,10 @@
 # rails49.org
 
+> The code moved to the folder
+> [`rails49.org/`](https://github.com/rails49/rails49/tree/main/rails49.org)
+> of `rails49/rails49`. This repository is archived. Its open issues were
+> transferred to `rails49/rails49`. Its tags and closed issues stay here.
+
 The landing page served at the apex of `rails49.org`, and where the project's
 end-user documentation will grow.
 
